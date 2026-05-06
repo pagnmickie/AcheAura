@@ -1,75 +1,44 @@
-# React + TypeScript + Vite
+# AcheAura 🌪️
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+AcheAura is a beautiful, mobile-first web application designed to help you track your daily pain levels and correlate them with local barometric pressure readings. If you've ever wondered whether the weather affects how you feel, AcheAura makes it easy to find out by combining personal pain logs with real-time atmospheric data.
 
-Currently, two official plugins are available:
+## Features ✨
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Pain Tracking**: Quickly log your daily pain level on a scale from 1 to 10.
+- **Weather Integration**: Automatically fetches local barometric pressure readings based on your geolocation.
+- **Data Correlation**: View historical charts to analyze the relationship between your pain levels and atmospheric pressure over time.
+- **Responsive Design**: A premium, dynamic user interface with modern glassmorphism aesthetics, designed to look stunning on both mobile and desktop.
 
-## React Compiler
+## Tech Stack 🛠️
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Framework**: React with TypeScript and Vite
+- **Icons**: Lucide React
+- **Styling**: Modern Vanilla CSS with CSS Variables and Animations
+- **Charting**: Recharts (for data visualization)
 
-## Expanding the ESLint configuration
+## Getting Started 🚀
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### Prerequisites
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- Node.js (v18 or higher recommended)
+- npm
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Installation
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+1. Install the dependencies:
+   ```bash
+   npm install
+   ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+2. Start the development server:
+   ```bash
+   npm run dev
+   ```
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+3. Open your browser and navigate to `http://localhost:5173` to see the app in action.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-# AcheAura
-# AcheAura
+## Usage 📱
+
+1. **Allow Location Access**: When prompted, allow the app to access your location so it can fetch the current weather and barometric pressure for your area.
+2. **Log Your Pain**: Select your current pain level and tap the "Log Pain" button.
+3. **View History**: Check the history chart to see your past logs, comparing your pain levels to the barometric pressure at the time of logging.
